@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI Prompt Playground Local screenshot placeholder</title>
+  <desc id="desc">A placeholder frame for the app screenshot.</desc>
+  <rect width="1280" height="720" fill="#0b1118"/>
+  <rect x="80" y="72" width="1120" height="576" rx="24" fill="#111a24" stroke="#2d3b4f" stroke-width="2"/>
+  <rect x="112" y="112" width="256" height="496" rx="18" fill="#162230"/>
+  <rect x="400" y="112" width="480" height="496" rx="18" fill="#f7f8fb"/>
+  <rect x="912" y="112" width="256" height="496" rx="18" fill="#162230"/>
+  <rect x="432" y="152" width="384" height="78" rx="14" fill="#ffffff" stroke="#d8dee8"/>
+  <rect x="432" y="254" width="384" height="78" rx="14" fill="#ffffff" stroke="#d8dee8"/>
+  <rect x="432" y="356" width="384" height="78" rx="14" fill="#ffffff" stroke="#d8dee8"/>
+  <circle cx="152" cy="152" r="16" fill="#45c7b3"/>
+  <rect x="184" y="140" width="128" height="24" rx="12" fill="#9aa8ba"/>
+  <rect x="944" y="152" width="176" height="18" rx="9" fill="#45c7b3"/>
+  <rect x="944" y="192" width="160" height="18" rx="9" fill="#f7c948"/>
+  <rect x="944" y="232" width="120" height="18" rx="9" fill="#9aa8ba"/>
+  <text x="640" y="642" text-anchor="middle" fill="#f5f7fb" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">AI Prompt Playground Local</text>
+</svg>
