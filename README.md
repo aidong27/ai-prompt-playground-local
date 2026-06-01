@@ -46,6 +46,20 @@ npm run build
 npm run preview
 ```
 
+## GitHub Pages
+
+For GitHub Pages under the repository path, build with the Pages base path:
+
+```bash
+npm run build:pages
+```
+
+Then deploy the generated `dist` directory with GitHub Pages. A common path is:
+
+1. Open the repository settings on GitHub.
+2. Go to Pages.
+3. Choose GitHub Actions or upload/deploy the `dist` output with your preferred Pages workflow.
+
 ## Data Privacy
 
 All prompt data is stored in the current browser's `localStorage` under project-specific keys. The app does not upload prompts to a server, does not include real API keys, and does not make default external AI API requests.
